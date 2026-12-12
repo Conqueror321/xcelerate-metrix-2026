@@ -1,0 +1,7 @@
+.DS_Store
+~$*
+.venv/
+node_modules/
+__pycache__/
+# архив кейса дублирует папку xcelerate-metrix-case/
+xcelerate-metrix-case.zip
